@@ -84,8 +84,23 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DailyPlannerForm.resx">
+      <DependentUpon>DailyPlannerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FocusTimerForm.resx">
+      <DependentUpon>FocusTimerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HabitTrackerForm.resx">
+      <DependentUpon>HabitTrackerForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MDIProductivityDashboard..resx">
       <DependentUpon>MDIProductivityDashboard..cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NotesJournalForm.resx">
+      <DependentUpon>NotesJournalForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

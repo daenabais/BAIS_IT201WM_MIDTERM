@@ -16,5 +16,30 @@ namespace BAIS_IT201WM_MIDTERM
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtHabitName.Text))
+            {
+                MessageBox.Show("Please enter a habit.");
+                return;
+            }
+            lbHabits.Items.Add(txtHabitName.Text);
+            txtHabitName.Clear();
+        }
+
+        private void btnDone_Click(object sender, EventArgs e)
+        {
+            if (lbHabits.SelectedItem != null)
+            {
+                lbDone.Items.Add(lbHabits.SelectedItem);
+                lbHabits.Items.Remove(lbHabits.SelectedItem);
+            }
+            else
+            {
+                MessageBox.Show("Select a habit to mark as done.");
+            }
+        }
     }
-}
+    }
+

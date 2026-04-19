@@ -16,5 +16,34 @@ namespace BAIS_IT201WM_MIDTERM
         {
             InitializeComponent();
         }
+
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+            string notes = txtNotes.Text;
+
+            if (string.IsNullOrWhiteSpace(notes))
+            {
+                MessageBox.Show("Note cannot be empty.",
+                                "Validation Error",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Warning);
+                return;
+            }
+            lbSavedNotes.Items.Add(notes);
+
+            
+            txtNotes.Clear();
+
+        }
+
+        private void btnClear_Click(object sender, EventArgs e)
+        {
+            txtNotes.Clear();
+        }
+
+        private void txtNotes_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
